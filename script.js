@@ -7,12 +7,19 @@
     en: {
       pageTitle: "Puspanjali | পুষ্পাঞ্জলি — Puja Essentials · Sollong (Dolapani), Nagaon",
       brandScript: "পুষ্পাঞ্জলি",
+      silghatCaption: "Sri Sri Kamakhya Dewaloy, Silghat (1745 CE)",
+      silghatKicker: "Silghat · Kaliabor, Nagaon, Assam",
+      silghatTitle:
+        "Kamakhya Silghat Shaktipeeth — Darshan & Puja Samagri Guidance",
+      silghatDesc:
+        "Visiting the sacred 1745 CE Sri Sri Kamakhya Dewaloy? Message us directly for darshan timing, route tips, and authentic puja samagri guidance.",
+      guideMeCta: "Guide Me",
       heroLocation: "Sollong (Dolapani) · Nagaon, Assam 782143",
       heroTitle: "Sacred essentials for every home & ceremony.",
       heroSubtitle:
         "Pure dhoop, diyas, garlands, brassware, panchamrit, and yajna samagri — thoughtfully gathered for daily worship, vrat, and festivals across Sollong Dolapani.",
       orderNow: "Order Now",
-      sayHello: "Say Hello",
+      sendPujaList: "Send Your Puja List",
       browseLink: "Explore 9 Categories",
       stampTop: "Sollong · Dolapani",
       stampBottom: "5% Less Price Guarantee",
@@ -107,7 +114,9 @@
       waOrderMsg:
         "Namaskar Puspanjali (Sollong, Dolapani)! I would like to order puja essentials.",
       waHelloMsg:
-        "Hello Puspanjali (Sollong, Dolapani)! I would like to inquire about your store.",
+        "Namaskar Puspanjali (Sollong, Dolapani)! I am sending my Puja Samagri list here. Please check availability and price with your 5% lower price guarantee.",
+      waGuideMsg:
+        "Namaskar Puspanjali! I would like Darshan and Puja Samagri guidance for Kamakhya Silghat Shaktipeeth (Nagaon, Assam). Please guide me.",
       waListMsg:
         "Namaskar Puspanjali! I have a complete puja list to order for pickup at Sollong (Dolapani). Please help me prepare it.",
       waCatTemplate: (title) =>
@@ -117,12 +126,19 @@
     hi: {
       pageTitle: "पुष्पांजलि | Puspanjali — पूजा सामग्री · सोल्लोंग (डोलापानी), नगांव",
       brandScript: "पुष्पांजलि",
+      silghatCaption: "श्री श्री कामाख्या देवालय, सिलघाट (1745 ई.)",
+      silghatKicker: "सिलघाट · कलियाबोर, नगांव, असम",
+      silghatTitle:
+        "कामाख्या सिलघाट शक्तिपीठ — दर्शन एवं पूजा सामग्री मार्गदर्शन",
+      silghatDesc:
+        "पवित्र 1745 ई. श्री श्री कामाख्या देवालय के दर्शन के लिए आ रहे हैं? दर्शन समय, मार्ग और पूजा सामग्री मार्गदर्शन के लिए सीधे संदेश भेजें।",
+      guideMeCta: "मार्गदर्शन लें",
       heroLocation: "सोल्लोंग (डोलापानी) · नगांव, असम 782143",
       heroTitle: "हर घर और शुभ अनुष्ठान के लिए शुद्ध पूजा सामग्री।",
       heroSubtitle:
         "सोल्लोंग डोलापानी के परिवारों और मंदिरों के लिए शुद्ध धूप, दीप, माला, पीतल के बर्तन, पंचामृत और यज्ञ सामग्री — आत्मीय सेवा के साथ।",
       orderNow: "अभी ऑर्डर करें",
-      sayHello: "नमस्ते कहें",
+      sendPujaList: "पूजा सामग्री सूची भेजें",
       browseLink: "9 श्रेणियाँ देखें",
       stampTop: "सोल्लोंग · डोलापानी",
       stampBottom: "5% कम मूल्य की गारंटी",
@@ -217,7 +233,9 @@
       waOrderMsg:
         "नमस्कार पुष्पांजलि (सोल्लोंग, डोलापानी)! मुझे पूजा सामग्री का ऑर्डर देना है।",
       waHelloMsg:
-        "नमस्ते पुष्पांजलि (सोल्लोंग, डोलापानी)! मैं आपकी दुकान के बारे में जानकारी चाहता/चाहती हूँ।",
+        "नमस्कार पुष्पांजलि (सोल्लोंग, डोलापानी)! मैं अपनी पूजा सामग्री की सूची भेज रहा/रही हूँ। कृपया उपलब्धता और 5% कम मूल्य गारंटी के साथ राशि बताएं।",
+      waGuideMsg:
+        "नमस्कार पुष्पांजलि! मुझे कामाख्या सिलघाट शक्तिपीठ (नगांव, असम) दर्शन और पूजा सामग्री के लिए मार्गदर्शन चाहिए। कृपया मार्गदर्शन करें।",
       waListMsg:
         "नमस्कार पुष्पांजलि! मेरे पास पूजा की पूरी सूची है (सोल्लोंग, डोलापानी)। कृपया तैयार करने में मदद करें।",
       waCatTemplate: (title) =>
@@ -227,12 +245,19 @@
     as: {
       pageTitle: "পুষ্পাঞ্জলি | Puspanjali — পূজা সামগ্ৰী · চোলং (দোলাপানী), নগাঁও",
       brandScript: "পুষ্পাঞ্জলি",
+      silghatCaption: "শ্ৰী শ্ৰী কামাখ্যা দেৱালয়, শিলঘাট (১৭৪৫ খ্ৰীঃ)",
+      silghatKicker: "শিলঘাট · কলিয়াবৰ, নগাঁও, অসম",
+      silghatTitle:
+        "কামাখ্যা শিলঘাট শক্তিপীঠ — দৰ্শন আৰু পূজা সামগ্ৰীৰ পথ প্ৰদৰ্শন",
+      silghatDesc:
+        "পৱিত্ৰ ১৭৪৫ খ্ৰীষ্টাব্দৰ শ্ৰী শ্ৰী কামাখ্যা দেৱালয় দৰ্শনৰ বাবে আহিছেনে? দৰ্শনৰ সময়, পথ আৰু পূজা সামগ্ৰীৰ সঠিক পৰামৰ্শৰ বাবে পোনপটীয়াকৈ মেছেজ কৰক।",
+      guideMeCta: "পথ প্ৰদৰ্শন লওক",
       heroLocation: "চোলং (দোলাপানী) · নগাঁও, অসম ৭৮২১৪৩",
       heroTitle: "প্ৰতিটো ঘৰ আৰু শুভ অনুষ্ঠানৰ বাবে শুদ্ধ পূজা সামগ্ৰী।",
       heroSubtitle:
         "চোলং দোলাপানীৰ পৰিয়াল আৰু মন্দিৰসমূহৰ বাবে শুদ্ধ ধূপ, দীপ, মালা, পিতলৰ বাচন, পঞ্চামৃত আৰু যজ্ঞ সামগ্ৰী — আন্তৰিক সেৱাৰ সৈতে।",
       orderNow: "অৰ্ডাৰ কৰক",
-      sayHello: "নমস্কাৰ জনাওক",
+      sendPujaList: "পূজা সামগ্ৰীৰ তালিকা পঠিয়াওক",
       browseLink: "৯টা শ্ৰেণী চাওক",
       stampTop: "চোলং · দোলাপানী",
       stampBottom: "৫% কম মূল্যৰ গেৰাণ্টি",
@@ -327,7 +352,9 @@
       waOrderMsg:
         "নমস্কাৰ পুষ্পাঞ্জলি (চোলং, দোলাপানী)! মই পূজা সামগ্ৰী অৰ্ডাৰ কৰিব বিচাৰিছোঁ।",
       waHelloMsg:
-        "নমস্কাৰ পুষ্পাঞ্জলি (চোলং, দোলাপানী)! মই আপোনালোকৰ দোকানৰ বিষয়ে জানিব বিচাৰিছোঁ।",
+        "নমস্কাৰ পুষ্পাঞ্জলি (চোলং, দোলাপানী)! মই ইয়াত মোৰ পূজা সামগ্ৰীৰ তালিকা পঠিয়াইছোঁ। অনুগ্ৰহ কৰি উপলব্ধতা আৰু ৫% কম মূল্যৰ গেৰাণ্টিৰ সৈতে মুঠ মূল্য জনাওক।",
+      waGuideMsg:
+        "নমস্কাৰ পুষ্পাঞ্জলি! মই কামাখ্যা শিলঘাট শক্তিপীঠ (নগাঁও, অসম) দৰ্শন আৰু পূজা সামগ্ৰীৰ বাবে পথ প্ৰদৰ্শন বিচাৰিছোঁ। অনুগ্ৰহ কৰি সহায় কৰক।",
       waListMsg:
         "নমস্কাৰ পুষ্পাঞ্জলি! মোৰ ওচৰত পূজাৰ সম্পূৰ্ণ তালিকা আছে (চোলং, দোলাপানী)। অনুগ্ৰহ কৰি সাজু কৰাত সহায় কৰক।",
       waCatTemplate: (title) =>
@@ -349,6 +376,7 @@
     document.getElementById("visitHelloBtn"),
     document.getElementById("floatingWaBtn"),
   ];
+  const guideMeBtn = document.getElementById("guideMeBtn");
   const listOrderBtn = document.getElementById("listOrderBtn");
 
   function waUrl(message) {
@@ -379,6 +407,7 @@
       helloLinks.forEach((a) => {
         if (a) a.href = waUrl(dict.waHelloMsg);
       });
+      if (guideMeBtn) guideMeBtn.href = waUrl(dict.waGuideMsg);
       if (listOrderBtn) listOrderBtn.href = waUrl(dict.waListMsg);
 
       // Category-specific WhatsApp Order Now links
